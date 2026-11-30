@@ -2,11 +2,11 @@
 #include <string>
 
 int main() {
-    // Ввод имени пользователя через std::cin
+    // Read user name via std::cin.
     std::string name;
     std::cout << "Enter your name: ";
     std::cin >> name;
-    // Вывод приветствия пользователю
+    // Print greeting message.
     std::cout << "Hello world from @" << name << std::endl;
     return 0;
 }
