@@ -1,11 +1,12 @@
 #include <iostream>
 #include <string>
-using namespace std;
 
 int main() {
-    string name;
-    cout << "Enter your name: ";
-    cin >> name;
-    cout << "Hello world from @" << name << endl;
+    // Ввод имени пользователя через std::cin
+    std::string name;
+    std::cout << "Enter your name: ";
+    std::cin >> name;
+    // Вывод приветствия пользователю
+    std::cout << "Hello world from @" << name << std::endl;
     return 0;
 }
